@@ -12,5 +12,6 @@ Los retos se irán proponiendo, habitualmente luego de una disertación teórica
 [Reto 004 - Refactoring de propuesta](reto004.md)|Viernes 23|reto-004
 [Reto 005 - Uroboro vII](reto005.md)|Lunes 16|reto-005
 [Reto 006 - Máquinas expendedoras](reto006.md)|Miércoles 2|reto-006
+[Reto 007](reto007.md)|Lunes 14|reto-007
 
 </div>
