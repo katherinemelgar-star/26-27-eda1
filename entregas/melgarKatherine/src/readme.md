@@ -15,7 +15,7 @@ Representa la estructura oficial del grado mediante cuatro niveles:
 
 **Grado → Curso → Semestre → Asignatura**
 
-[Consultar árbol del grado](diagramas/01-arbol-grado.md)
+[Consultar árbol del grado](diagramas/01-arbol-grado.puml)
 
 ### 2. Árbol del alumno
 
@@ -23,13 +23,13 @@ Representa la trayectoria académica individual de cada estudiante:
 
 **Alumno → Curso → Semestre → Asignatura → Convocatorias**
 
-[Consultar árbol del alumno](diagramas/02-arbol-alumno.md)
+[Consultar árbol del alumno](diagramas/02-arbol-alumno.puml)
 
 ### 3. Grafo de relaciones
 
 Representa la conexión entre el plan de estudios oficial y las matrículas de los alumnos.
 
-[Consultar grafo de relaciones](diagramas/03-relacion-grafo.md)
+[Consultar grafo de relaciones](diagramas/03-relacion-grafo.puml)
 
 ## Reglas del modelo
 
